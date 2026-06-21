@@ -6,85 +6,80 @@
 <title>Knee Pain Awareness Campaign</title>
 
 <style>
-    body{
-        margin:0;
-        font-family:Arial, sans-serif;
-        background:#f4f7fb;
-        color:#333;
-    }
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f7fa;
+}
 
-    .hero{
-        background:linear-gradient(135deg,#0f4c81,#4a90e2);
-        color:white;
-        text-align:center;
-        padding:60px 20px;
-    }
+.hero{
+    background:#0f4c81;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
 
-    .hero h1{
-        font-size:42px;
-        margin-bottom:15px;
-    }
+.hero img{
+    width:300px;
+    max-width:100%;
+    border-radius:12px;
+    margin-top:20px;
+}
 
-    .hero p{
-        font-size:20px;
-        max-width:800px;
-        margin:auto;
-    }
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+}
 
-    .container{
-        max-width:1100px;
-        margin:auto;
-        padding:40px 20px;
-    }
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:25px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
 
-    .card{
-        background:white;
-        padding:25px;
-        border-radius:12px;
-        margin-bottom:25px;
-        box-shadow:0 2px 8px rgba(0,0,0,0.1);
-    }
+.section-image{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:15px auto;
+    border-radius:10px;
+}
 
-    h2{
-        color:#0f4c81;
-    }
+h2{
+    color:#0f4c81;
+}
 
-    ul li{
-        margin-bottom:10px;
-    }
+.btn{
+    background:#0f4c81;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
 
-    .btn{
-        display:inline-block;
-        background:#0f4c81;
-        color:white;
-        padding:14px 28px;
-        text-decoration:none;
-        border-radius:8px;
-        font-weight:bold;
-        cursor:pointer;
-        border:none;
-    }
+.btn:hover{
+    background:#08345a;
+}
 
-    .btn:hover{
-        background:#08345a;
-    }
+#message{
+    display:none;
+    margin-top:15px;
+    background:#e8f5e9;
+    padding:15px;
+    border-left:5px solid green;
+}
 
-    .alert-box{
-        display:none;
-        margin-top:20px;
-        background:#e8f5e9;
-        border-left:5px solid #28a745;
-        padding:15px;
-        border-radius:5px;
-    }
-
-    footer{
-        text-align:center;
-        background:#0f4c81;
-        color:white;
-        padding:20px;
-        margin-top:30px;
-    }
+footer{
+    background:#0f4c81;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
 </style>
 </head>
 
@@ -92,57 +87,71 @@
 
 <div class="hero">
     <h1>🦵 Knee Pain Awareness Campaign</h1>
-    <p>
-        Don't ignore persistent knee pain. Early action can improve mobility,
-        reduce discomfort, and help maintain an active lifestyle.
-    </p>
+    <p>Take care of your knees before pain limits your mobility.</p>
+
+    <img src="https://i.goopics.net/41wgfj.jpg"
+         alt="Knee Pain Awareness">
 </div>
 
 <div class="container">
 
     <div class="card">
         <h2>Common Symptoms</h2>
+
+        <img class="section-image"
+             src="https://i.goopics.net/nnwnfg.jpg"
+             alt="Knee Pain Symptoms">
+
         <ul>
+            <li>Pain while walking</li>
+            <li>Joint stiffness</li>
             <li>Swelling around the knee</li>
-            <li>Stiffness and reduced movement</li>
-            <li>Pain while walking or climbing stairs</li>
-            <li>Cracking or popping sounds</li>
+            <li>Difficulty climbing stairs</li>
             <li>Weakness or instability</li>
         </ul>
     </div>
 
     <div class="card">
-        <h2>Possible Causes</h2>
+        <h2>Causes of Knee Pain</h2>
+
+        <img class="section-image"
+             src="https://i.goopics.net/dj8mii.png"
+             alt="Exercise and Knee Health">
+
         <ul>
-            <li>Osteoarthritis</li>
+            <li>Arthritis</li>
             <li>Sports injuries</li>
-            <li>Ligament damage</li>
-            <li>Overuse of joints</li>
+            <li>Ligament tears</li>
+            <li>Overuse injuries</li>
             <li>Excess body weight</li>
         </ul>
     </div>
 
     <div class="card">
-        <h2>Tips for Healthy Knees</h2>
+        <h2>Prevention Tips</h2>
+
+        <img class="section-image"
+             src="https://i.goopics.net/41wgfj.jpg"
+             alt="Healthy Lifestyle">
+
         <ul>
-            <li>Maintain a healthy weight</li>
+            <li>Maintain healthy weight</li>
             <li>Exercise regularly</li>
-            <li>Stretch before physical activity</li>
+            <li>Stretch before workouts</li>
             <li>Wear supportive footwear</li>
-            <li>Seek medical advice for ongoing pain</li>
+            <li>Consult a doctor for persistent pain</li>
         </ul>
     </div>
 
     <div class="card" style="text-align:center;">
         <h2>Free Knee Health Check Reminder</h2>
-        <p>Click below to receive important knee care information.</p>
 
         <button class="btn" onclick="showMessage()">
             Learn More
         </button>
 
-        <div class="alert-box" id="message">
-            ✔ Early diagnosis and treatment can help prevent long-term joint damage.
+        <div id="message">
+            Early diagnosis can help prevent long-term joint damage.
             Consult a healthcare professional if knee pain persists.
         </div>
     </div>
@@ -154,8 +163,8 @@
 </footer>
 
 <script>
-function showMessage(){
-    document.getElementById("message").style.display="block";
+function showMessage() {
+    document.getElementById("message").style.display = "block";
 }
 </script>
 
