@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knee Pain Awareness Campaign</title>
+
+<style>
+    body{
+        margin:0;
+        font-family:Arial, sans-serif;
+        background:#f4f7fb;
+        color:#333;
+    }
+
+    .hero{
+        background:linear-gradient(135deg,#0f4c81,#4a90e2);
+        color:white;
+        text-align:center;
+        padding:60px 20px;
+    }
+
+    .hero h1{
+        font-size:42px;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        font-size:20px;
+        max-width:800px;
+        margin:auto;
+    }
+
+    .container{
+        max-width:1100px;
+        margin:auto;
+        padding:40px 20px;
+    }
+
+    .card{
+        background:white;
+        padding:25px;
+        border-radius:12px;
+        margin-bottom:25px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2{
+        color:#0f4c81;
+    }
+
+    ul li{
+        margin-bottom:10px;
+    }
+
+    .btn{
+        display:inline-block;
+        background:#0f4c81;
+        color:white;
+        padding:14px 28px;
+        text-decoration:none;
+        border-radius:8px;
+        font-weight:bold;
+        cursor:pointer;
+        border:none;
+    }
+
+    .btn:hover{
+        background:#08345a;
+    }
+
+    .alert-box{
+        display:none;
+        margin-top:20px;
+        background:#e8f5e9;
+        border-left:5px solid #28a745;
+        padding:15px;
+        border-radius:5px;
+    }
+
+    footer{
+        text-align:center;
+        background:#0f4c81;
+        color:white;
+        padding:20px;
+        margin-top:30px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>🦵 Knee Pain Awareness Campaign</h1>
+    <p>
+        Don't ignore persistent knee pain. Early action can improve mobility,
+        reduce discomfort, and help maintain an active lifestyle.
+    </p>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Common Symptoms</h2>
+        <ul>
+            <li>Swelling around the knee</li>
+            <li>Stiffness and reduced movement</li>
+            <li>Pain while walking or climbing stairs</li>
+            <li>Cracking or popping sounds</li>
+            <li>Weakness or instability</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Possible Causes</h2>
+        <ul>
+            <li>Osteoarthritis</li>
+            <li>Sports injuries</li>
+            <li>Ligament damage</li>
+            <li>Overuse of joints</li>
+            <li>Excess body weight</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Tips for Healthy Knees</h2>
+        <ul>
+            <li>Maintain a healthy weight</li>
+            <li>Exercise regularly</li>
+            <li>Stretch before physical activity</li>
+            <li>Wear supportive footwear</li>
+            <li>Seek medical advice for ongoing pain</li>
+        </ul>
+    </div>
+
+    <div class="card" style="text-align:center;">
+        <h2>Free Knee Health Check Reminder</h2>
+        <p>Click below to receive important knee care information.</p>
+
+        <button class="btn" onclick="showMessage()">
+            Learn More
+        </button>
+
+        <div class="alert-box" id="message">
+            ✔ Early diagnosis and treatment can help prevent long-term joint damage.
+            Consult a healthcare professional if knee pain persists.
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    Knee Pain Awareness Campaign © 2026
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
